@@ -1,6 +1,6 @@
 This document outlines the standardized data and code management practices for research and advisory projects within our computational limnology team.
 
-📁 **Project Structure & Lifecycle**
+# 📁 **Project Structure & Lifecycle**
 
 Each project must follow a consistent folder and documentation structure:
 
@@ -18,7 +18,7 @@ Each project must follow a consistent folder and documentation structure:
 └── devlog.md             # Log of decisions and progress (optional)
 ```
 
-🔄 **Version Control & Backup**
+# 🔄 **Version Control & Backup**
 - All projects must have a GitHub repository:
 
    - Public for research projects
@@ -29,7 +29,7 @@ Each project must follow a consistent folder and documentation structure:
 
 - (Ideally) Use standardized naming (e.g., ```project-<year>-<topic>```)
 
-🧪 **Reproducibility Standards**
+# 🧪 **Reproducibility Standards**
 
 - Use {targets} (R) or snakemake (Python/bash) for all analysis pipelines
 
@@ -39,7 +39,7 @@ Each project must follow a consistent folder and documentation structure:
 
 - Clearly comment all scripts and functions
 
-📦 **Data Publishing & Archiving**
+# 📦 **Data Publishing & Archiving**
 
 - On completion, archive the GitHub repository to Zenodo to mint a DOI
 
@@ -47,7 +47,7 @@ Each project must follow a consistent folder and documentation structure:
 
 - Tag final release version for reproducibility and reference
 
-✅ **FAIR Data Principles**
+# ✅ **FAIR Data Principles**
 
 All datasets *should* follow FAIR guidelines:
 
@@ -67,7 +67,7 @@ Each dataset must be accompanied by meta-data:
 
 - Collection date, location, and processing steps
 
-🧾 **Documentation & Communication**
+# 🧾 **Documentation & Communication**
 
 All code must be well-commented and follow team style guides
 
@@ -83,7 +83,7 @@ Project documentation includes:
 
 - GitHub Issues – Task and discussion tracking (encouraged)
 
-⚙️ **Automation & Tools**
+# ⚙️ **Automation & Tools**
 
 Automate repetitive tasks where possible:
 
