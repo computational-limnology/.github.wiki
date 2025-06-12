@@ -2,7 +2,7 @@ This document outlines the standardized data and code management practices for r
 
 # 📁 **Project File Structure**
 
-Each project must follow a consistent folder and documentation structure:
+Each project must follow a consistent folder and documentation structure similar to this:
 
 ```project-name/
 
@@ -79,7 +79,7 @@ Project documentation includes:
 
 - devlog.md – Key decisions and changes
 
-- GitHub Projects – Plan and track decisions
+- GitHub Projects – Plan and track decisions and work packages
 
 - GitHub Issues – Task and discussion tracking (encouraged)
 
