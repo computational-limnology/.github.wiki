@@ -1,0 +1,4 @@
+- every research (public) and advisory (private) project needs a github repository
+- projects need to have local clone at AU's O:\ drive as backup
+- finished research projects need to be published to receive a DOI (e.g., Zenodo)
+- data analysis projects for publications, reports, or exploration should have a reproducible workflow, e.g., targets
