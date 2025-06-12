@@ -11,6 +11,7 @@ Each project must follow a consistent folder and documentation structure:
 ├── scripts/              # Analysis and workflow scripts
 ├── outputs/              # Results: figures, tables, model output
 ├── reports/              # Reports, manuscripts
+├── figures/              # Figures, visualizations
 ├── targets.R             # Workflow pipeline (e.g., {targets} in R)
 ├── renv/ or environment.yml # Environment/dependency management
 └── devlog.md             # Log of decisions and progress (optional)
