@@ -79,6 +79,8 @@ Project documentation includes:
 
 - devlog.md – Key decisions and changes
 
+- GitHub Projects – Plan and track decisions
+
 - GitHub Issues – Task and discussion tracking (encouraged)
 
 ⚙️ **Automation & Tools**
