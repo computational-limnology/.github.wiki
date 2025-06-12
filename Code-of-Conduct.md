@@ -9,3 +9,7 @@ We are dedicated to providing a welcoming and supportive environment for all peo
 - Gracefully accept constructive criticism
 - Focus on what is best for the team
 - Show courtesy and respect towards other team members and colleagues
+
+We are committed to providing a safe, inclusive, and harassment-free experience to everyone. This statement was developed with the goal of affirming our shared values of diversity, equity, and inclusion (DEI) and is grounded in our team's commitment to everyone’s personal and scientific growth and development. This is a living document that we can and will revisit.
+
+Safe, inclusive, and harassment-free environments don’t just happen: they are created by both 1) day-to-day interactions we all have with each other and 2) ensuring that DEI is embedded in the group’s longer-term strategic decisions. It is the responsibility of all members of our group to work together to create and maintain a safe, inclusive, harassment-free environment for all.
