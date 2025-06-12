@@ -85,6 +85,8 @@ Project documentation includes:
 
 Automate repetitive tasks where possible:
 
+- Convert often used scripts or functions into packages/libraries (R, Python)
+
 - GitHub repo creation, license, and structure setup
 
 - Sync to O:\ drive using post-commit hooks or scheduled scripts
