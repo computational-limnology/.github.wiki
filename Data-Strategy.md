@@ -30,6 +30,7 @@ Each project must follow a consistent folder and documentation structure:
 - (Ideally) Use standardized naming (e.g., ```project-<year>-<topic>```)
 
 🧪 **Reproducibility Standards**
+
 - Use {targets} (R) or snakemake (Python/bash) for all analysis pipelines
 
 - Final results must be fully reproducible from raw data
@@ -39,6 +40,7 @@ Each project must follow a consistent folder and documentation structure:
 - Clearly comment all scripts and functions
 
 📦 **Data Publishing & Archiving**
+
 - On completion, archive the GitHub repository to Zenodo to mint a DOI
 
 - Include a CITATION.cff file for machine-readable citation metadata
@@ -46,6 +48,7 @@ Each project must follow a consistent folder and documentation structure:
 - Tag final release version for reproducibility and reference
 
 ✅ **FAIR Data Principles**
+
 All datasets *should* follow FAIR guidelines:
 
 - Findable: Documented, discoverable via DOI
@@ -67,6 +70,7 @@ Each dataset must be accompanied by meta-data:
 🧾 **Documentation & Communication**
 
 All code must be well-commented and follow team style guides
+
 - Preferably using {roxygen2} for commenting
 
 Project documentation includes:
@@ -78,6 +82,7 @@ Project documentation includes:
 - GitHub Issues – Task and discussion tracking (encouraged)
 
 ⚙️ **Automation & Tools**
+
 Automate repetitive tasks where possible:
 
 - GitHub repo creation, license, and structure setup
