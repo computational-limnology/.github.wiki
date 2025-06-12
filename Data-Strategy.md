@@ -1,6 +1,7 @@
 This document outlines the standardized data and code management practices for research and advisory projects within our computational limnology team.
 
 📁 **Project Structure & Lifecycle**
+
 Each project must follow a consistent folder and documentation structure:
 
 ```project-name/
