@@ -1,5 +1,9 @@
-- every research (public) and advisory (private) project needs a github repository
-- projects need to have local clone at AU's O:\ drive as backup
-- finished research projects need to be published to receive a DOI (e.g., Zenodo)
-- data analysis projects for publications, reports, or exploration should have a reproducible workflow, e.g., targets
-- Metadata for files and comments for scripts.
+- every research (public) and advisory (private) project needs a github repository. They should follow the template repository format (data, R, figures, docs etc)
+- Document naming rules?
+- Projects need to have local clone at AU's O:\ drive as backup
+- Finished research projects need to be published to receive a DOI (e.g., Zenodo)
+- Data analysis projects for publications, reports, or exploration should have a reproducible workflow, e.g., targets
+- Metadata for files  
+- comments for scripts (Preferably using roxygen2).
+- README for the each project
+- In the long term we should think about common database structure for all the projects we have worked on.
