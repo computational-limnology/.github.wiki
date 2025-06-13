@@ -1,5 +1,3 @@
-**Team Meetings**
-
 To promote collaboration, accountability, and continuous progress within our team, we will implement a structured approach to regular team meetings. These meetings are essential for maintaining open communication, aligning research objectives, clarifying expectations, addressing challenges early, and fostering a supportive team environment.
 
 # **Meeting Types and Frequency**
