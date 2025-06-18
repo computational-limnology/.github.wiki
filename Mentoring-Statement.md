@@ -1,7 +1,7 @@
 
 We as humans err. Mostly. Or, at least, very often. But we also learn from past experiences. Therefore, I want to support my mentees as much as I can to give you back some of the things that I have learned during my academic journey. I am convinced the best way to do science is by ***(i) being curious and honest, (ii) being mindful and open to new opinions, as well as (iii) working collaboratively and interdisciplinary.***
 
-This statement was drafted by Robert Ladwig during a course at the University of Wisconsin-Madison.
+This statement was drafted by Robert Ladwig during a course at the University of Wisconsin-Madison in 2021.
 
 # (i) Curiosity leading to expertise and self efficacy
 
