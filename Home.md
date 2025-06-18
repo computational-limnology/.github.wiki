@@ -6,3 +6,4 @@ Here you will find an overview of our important team documents (which can be cha
 - [Code of Conduct](https://github.com/computational-limnology/.github/wiki/Code-of-Conduct)
 - [Data strategy](https://github.com/computational-limnology/.github/wiki/Data-Strategy)
 - [Meetings](https://github.com/computational-limnology/.github/wiki/Meetings)
+- [Mentoring](https://github.com/computational-limnology/.github/wiki/Mentoring-Statement)
