@@ -15,11 +15,9 @@ I want you to succeed in your career and scientific endeavours. Therefore, I wan
 
 _Our team_
 
-We should communicate openly our thoughts, as well as results and findings without masking failures. It is totally okay when you accidentally lose equipment in the field or find an embarrassing bug in the code after hours of producing plots. That has happened to all of us. I even lost a whole buoy with expensive loggers once (luckily, I recovered it a year later). Another time, I accidentally pushed our institute's server password in plain text to GitHub. Mistakes happen. I strive to create a team that is an open space for discussions without discrimination and I hope that in our team community we can support each other scientifically as well as mentally. I am eager to also hear your expectations on me, and to get to know you on a personal level to an extent that is comfortable for both of us.
+We should openly communicate our thoughts, as well as results and findings without masking failures. It is totally okay when you accidentally lose equipment in the field or find an embarrassing bug in the code after hours of producing plots. That has happened to all of us. I even lost a whole buoy with expensive loggers once (luckily, I recovered it a year later). Another time, I accidentally pushed our institute's server password in plain text to GitHub. Mistakes happen. I strive to create a team that is an open space for discussions without discrimination and I hope that in our team community we can support each other scientifically as well as mentally. I am eager to also hear your expectations on me, and to get to know you on a personal level to an extent that is comfortable for both of us.
 
 **What do I expect?** I expect from you to reach out for help and support when you feel you need it, to be inclusive to our team, and to acknowledge what is working and what is not.  
-
-This statement was drafted by Robert Ladwig during a course at the University of Wisconsin-Madison.
 
 # (iii) We advocate team work, open data and open science
 
